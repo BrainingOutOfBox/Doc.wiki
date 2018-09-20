@@ -33,7 +33,8 @@
 * Keine Abschnitte mit nur einem Unterabschnitt
 * Nicht über 8/9 Unterkapitel, ansonsten in Anhang
 * Domainanalyse -> Anforderungsanalyse in einem
-* *Inhaltscheckliste* (normativ) auf Anleitung Dokumentation (OSX: //c206.hsr.ch/skripte/Informatik/Fachbereich/Bachelor-Arbeit_Informatik/BAI14)
+* *Inhaltscheckliste* (normativ) auf Anleitung Dokumentation 
+(OSX: //c206.hsr.ch/skripte/Informatik/Fachbereich/Bachelor-Arbeit_Informatik/BAI14)
 (Windows: \\c206.hsr.ch\skripte\Informatik\Fachbereich\Bachelor-Arbeit_Informatik\BAI14)
 * NFA, Qualitätsattribute noch reinnehmen
 * Anstelle von Ergebnisse, Architektur und Implementierung
