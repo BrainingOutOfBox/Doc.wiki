@@ -1,6 +1,6 @@
 # Meeting notes 20.09.2018
 
-## Attendees
+## Anwesende
 * Prof. Olaf Zimmermann
 * Elias Brunner
 * Oliver Dias
@@ -10,20 +10,20 @@
 * Repos private umstellen
 * Projektleiter Position wechseln
 * Meeting wird ab nächster Woche von uns geleitet
-* @socadk
+* Github: @socadk
 * Meeting notes als md mail im Anhang
 * 24h vor Meeting Tasks abgeben für Review, Mittwoch Vormittags
 
 ### Randbedingungen
 * Abgabe Projekt: 21.12.2018 12:00/16:00
-* Allgemeine Termine befinden sich auf SA-Website/SkripteServer/Intranet Studien
+* Allgemeine Termine befinden sich auf SA-Website/SkripteServer/Intranet Studien (siehe usefull links)
 * Benotungskriterien nächstes mal genauer, hält sich an Vorgabe
 
 ### Review Aufgabenstellung
 * Formulierung hat noch Luft noch oben
 * Berichte werden in aktiv geschrieben
 * Technisches Schreiben Buch: unter [ifs.hsr.ch](https://www.ifs.hsr.ch/index.php?id=13194&L=4campusmap%2F), [Texte für die Technik](https://link.springer.com/book/10.1007%2F978-3-642-13827-0)
-* 
+
 
 ### Documentation Review
 * 3 mal Story erzählen -> Abstract, Management Summary, Bericht selbst
@@ -56,12 +56,14 @@
 * in eprints bereits betreute Arbeiten, als Vorbild anschauen
 * Architekturentscheide begründen und beschreiben, Design welche Patterns etc zeigen
 * Editorielle Qualität
-* 
+
 ## Tasks until next meeting
-Standardmässig 9 Uhr Donnerstags, in Absprache geht auch späterer Termin am Vormittag
-### Prof. Olaf Zimmermann
+* Standardmässig 9 Uhr Donnerstags, in Absprache geht auch späterer Termin am Vormittag
+
+### Prof. Dr. Olaf Zimmermann
 * Bewertungskriterien anschauen
+
 ### Elias & Oli
-* Einverständniserklärung
+* Einverständniserklärung unterschreiben
 * Unseren Strukturierungsvorschlag mit Inhaltscheckliste vom Skritpeserver anpassen
 * Welche Methodenelemente sollen verwendet werden von Scrum, RUP
