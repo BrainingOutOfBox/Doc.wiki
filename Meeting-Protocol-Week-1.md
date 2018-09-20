@@ -15,7 +15,7 @@
 * Standardmässig findet Meeting Donnerstags um 9 Uhr statt, in Absprache auch späterere Termine am Vormittag möglich
 
 ### Randbedingungen
-* Abgabe Projekt: 21.12.2018 12:00/16:00
+* Abgabe Projekt: Heraufladen auf archiv-i.hsr.ch 21.12.2018 12:00 Uhr
 * Allgemeine Termine befinden sich auf SA-Website/SkripteServer/Intranet Studien/Bachelorarbeit (siehe useful links)
 * Benotungskriterien nächstes mal genauer, hält sich an Vorgabe
 
