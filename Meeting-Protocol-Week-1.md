@@ -22,7 +22,7 @@
 ### Review Aufgabenstellung
 * Formulierung hat noch Luft noch oben
 * Berichte werden in aktiv geschrieben
-* Technisches Schreiben Buch: unter [ifs.hsr.ch](https://www.ifs.hsr.ch/index.php?id=13194&L=4campusmap%2F), Texten für die Technik
+* Technisches Schreiben Buch: unter [ifs.hsr.ch](https://www.ifs.hsr.ch/index.php?id=13194&L=4campusmap%2F), [Texte für die Technik](https://link.springer.com/book/10.1007%2F978-3-642-13827-0)
 * 
 
 ### Documentation Review
