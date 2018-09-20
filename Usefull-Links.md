@@ -3,5 +3,4 @@
 * [Texten für die Technik](https://link.springer.com/book/10.1007%2F978-3-642-13827-0#about)
 
 # Script Server
-* [Folder Mac](//c206.hsr.ch/skripte/Informatik/Fachbereich/Bachelor-Arbeit_Informatik/BAI14)
-* [Folder Win](\\c206.hsr.ch\skripte\Informatik\Fachbereich\Bachelor-Arbeit_Informatik\BAI14)
+* [Folder](https://skripte.hsr.ch/Informatik/Fachbereich/Bachelor-Arbeit_Informatik/BAI14/)
