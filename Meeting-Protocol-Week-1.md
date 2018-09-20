@@ -22,7 +22,7 @@
 ### Review Aufgabenstellung
 * Formulierung hat noch Luft noch oben
 * Berichte werden in aktiv geschrieben
-* Technisches Schreiben Buch: unter ifs.hsr.ch, Texten für die Technik
+* Technisches Schreiben Buch: unter [ifs.hsr.ch](https://www.ifs.hsr.ch/index.php?id=13194&L=4campusmap%2F), Texten für die Technik
 * 
 
 ### Documentation Review
@@ -33,7 +33,8 @@
 * Keine Abschnitte mit nur einem Unterabschnitt
 * Nicht über 8/9 Unterkapitel, ansonsten in Anhang
 * Domainanalyse -> Anforderungsanalyse in einem
-* *Inhaltscheckliste* (normativ) auf Anleitung Dokumentation 
+* *Inhaltscheckliste* (normativ) auf Anleitung Dokumentation (OSX: //c206.hsr.ch/skripte/Informatik/Fachbereich/Bachelor-Arbeit_Informatik/BAI14)
+(Windows: \\c206.hsr.ch\skripte\Informatik\Fachbereich\Bachelor-Arbeit_Informatik\BAI14)
 * NFA, Qualitätsattribute noch reinnehmen
 * Anstelle von Ergebnisse, Architektur und Implementierung
 * Mit Überschrift kann der Leserschaft bekanntgemacht werden, für wer dieser Abschnitt geeignet ist.
@@ -49,7 +50,7 @@
 * Time Tracking
 * Als Anhang im Bericht
 * Jira geht iO
-* App Center auch iO
+* App Center iO
 
 ### Besonders wichtig
 * Projektverlauf: NFA sauber spezifizieren (spezifisch & messbar, überprüfbar) 7-10 reichen erstmal
@@ -58,7 +59,7 @@
 * Editorielle Qualität
 * 
 ## Tasks until next meeting
-Standardmässig 9Uhr Donnerstags, in Absprache geht auch späterer Termin am Vormittag
+Standardmässig 9 Uhr Donnerstags, in Absprache geht auch späterer Termin am Vormittag
 ### Prof. Olaf Zimmermann
 * Bewertungskriterien anschauen
 ### Elias & Oli
