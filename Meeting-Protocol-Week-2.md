@@ -10,6 +10,8 @@
 
 ### Time tracking
 * Reicht eine Auswertung von beiden zusammen? Zeitauswertung möglich
+### Unterschriften
+* Müssen all die unterschriebenen Dokumente in der Hauptabgabe sein? (inkl Inhaltsverzeichnis)
 ## Tasks until next meeting
 ### Prof. Dr. Olaf Zimmermann
 
