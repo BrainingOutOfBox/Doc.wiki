@@ -2,4 +2,4 @@
 
 [Meeting Week 2](https://github.com/BrainingOutOfBox/Doc/wiki/Meeting-Protocol-Week-2)
 
-[Useful Links](https://github.com/BrainingOutOfBox/Doc/wiki/Usefull-Links)
+[Useful Links](https://github.com/BrainingOutOfBox/Doc/wiki/Useful-Links)
