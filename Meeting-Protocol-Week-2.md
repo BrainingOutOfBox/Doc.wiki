@@ -25,6 +25,9 @@
 * Aus Erfahrung ist das Aufsetzten von TravisCI/Jankins sehr zeitaufwändig (1-2 Tage).
 * 4h Build Zeit pro Monat
 * Das automatische Ausführen von Tests sind wir am Aufsetzen
+### Backend
+* Aus eigener Erfahrung kenne ich das PlayFramework relativ gut.
+* Gibt es Frameworks, welche sonst noch erfohlen werden können?
 
 ## Tasks until next meeting
 ### Prof. Dr. Olaf Zimmermann
