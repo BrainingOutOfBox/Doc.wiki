@@ -14,7 +14,7 @@
 * Zeitauswertung möglich geortnet nach Benutzer, Vorgang, etc.
 ### Unterschriften
 * Müssen all die unterschriebenen Dokumente, Projektauftrag und Protokolle in der Hauptabgabe sein? (inkl Inhaltsverzeichnis)
-### Ripo auf private stellen
+### Repo auf private stellen
 * Wie wichtig ist das umstellen auf private?
 * [SonarQube](https://sonarcloud.io/about) kann nur auf Open Source Projekte gratis angewendet werden.
 * GitHub hat unseren Antrag abgelehnt.
